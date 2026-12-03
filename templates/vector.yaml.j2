@@ -1,0 +1,21 @@
+# {{ ansible_managed }}
+data_dir: "{{ vector_data_dir }}"
+
+sources:
+  demo_logs:
+    type: demo_logs
+    format: json
+    interval: {{ vector_demo_interval | int }}
+
+sinks:
+  clickhouse:
+    type: clickhouse
+    inputs:
+      - demo_logs
+    endpoint: "{{ vector_clickhouse_endpoint }}"
+    database: "{{ vector_clickhouse_database }}"
+    table: "{{ vector_clickhouse_table }}"
+    skip_unknown_fields: true
+    batch:
+      max_events: 1000
+      timeout_secs: 1

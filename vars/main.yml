@@ -1,0 +1,9 @@
+---
+# Internal role variables. They normally should not be overridden by users.
+vector_binary: /usr/bin/vector
+vector_config_path: "{{ vector_config_dir }}/{{ vector_config_file }}"
+vector_package_tmp: "/tmp/vector-{{ vector_version }}"
+
+# Official Vector packages: https://vector.dev/download/
+vector_deb_url: "https://packages.timber.io/vector/{{ vector_version }}/vector_{{ vector_version }}-1_amd64.deb"
+vector_rpm_url: "https://packages.timber.io/vector/{{ vector_version }}/vector-{{ vector_version }}-1.x86_64.rpm"

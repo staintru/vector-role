@@ -1,0 +1,33 @@
+---
+# Version of Vector to install.
+vector_version: "0.43.1"
+
+# Directory with the Vector configuration.
+vector_config_dir: /etc/vector
+
+# Main configuration file. Vector 0.43 reads YAML from this path by default.
+vector_config_file: vector.yaml
+
+# Name of the systemd unit shipped with the package.
+vector_service_name: vector
+
+# System user and group created by the Vector package.
+vector_user: vector
+vector_group: vector
+
+# Directory for Vector buffers and other runtime data.
+vector_data_dir: /var/lib/vector
+
+# Environment file used by the systemd unit (VECTOR_LOG, etc.).
+vector_env_file: /etc/default/vector
+
+# Vector's own log level: trace, debug, info, warn or error.
+vector_log_level: info
+
+# ClickHouse connection used by the demo sink.
+vector_clickhouse_endpoint: "http://127.0.0.1:8123"
+vector_clickhouse_database: logs
+vector_clickhouse_table: logs
+
+# Interval (in seconds) between demo log events.
+vector_demo_interval: 1

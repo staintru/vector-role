@@ -1,0 +1,29 @@
+---
+galaxy_info:
+  role_name: vector
+  author: "Staint"
+  description: >-
+    Install and configure Vector as a log collector with a ClickHouse sink.
+  company: Netology
+  license: MIT
+  min_ansible_version: "2.14"
+  platforms:
+    - name: Ubuntu
+      versions:
+        - jammy
+        - noble
+    - name: Debian
+      versions:
+        - bullseye
+        - bookworm
+    - name: EL
+      versions:
+        - "8"
+        - "9"
+  galaxy_tags:
+    - vector
+    - logging
+    - observability
+    - clickhouse
+
+dependencies: []
